@@ -22,7 +22,12 @@ public class AcessChecker {
 
         int code = sc.nextInt();
 
-        System.out.print("Code " + code + " -> " + checker(code));
+        if(code <= 0 || code > 7){
+            System.out.print("Invalid Argument");
+        }
+        else {
+            System.out.print("Code " + code + " -> " + checker(code));
+        }
         sc.close();
     }
 }
