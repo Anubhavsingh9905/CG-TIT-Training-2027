@@ -29,14 +29,14 @@ public class TrainArrival {
         
         String dayOrdays = (daysAhead == 1) ? "day" : "days";
 
-        String arrhr =  Integer.toString(arrHour);
-        if(arrHour < 10) arrhr =  "0" +  Integer.toString(arrHour);
+        String arrhrs =  Integer.toString(arrHour);
+        if(arrHour < 10) arrhrs =  "0" +  Integer.toString(arrHour);
 
         String arrmin =  Integer.toString(arrMinute);
         if(arrMinute < 10) arrmin =  "0" +  Integer.toString(arrMinute);
 
 
-        System.out.print("Arrival Time: " + arrhr + ":" + arrmin + " ( +" + daysAhead + " " + dayOrdays + " )");
+        System.out.print("Arrival Time: " + arrhrs + ":" + arrmin + " ( +" + daysAhead + " " + dayOrdays + " )");
         
         sc.close();
     }
